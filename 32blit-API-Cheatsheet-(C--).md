@@ -74,7 +74,7 @@ Alignment options are:
 
 Print the contents of message within a rectangle at x,y with a width of w and a height of h. Same as above.
 
-### Sprite, from sprite sheet index
+### Sprite, single from sprite sheet index
 `screen.sprite(i, Point(x,y), transformation)`
 
 Draw the sprite at index in the current sprite sheet to position `x,y`.
