@@ -26,24 +26,24 @@ Draw filled circle at `x,y` with radius `r`.
 ### Draw Triangle
 `screen.triangle(Point(x1,y1),Point(x2,y2),Point(x3,y3))`
 
-Draw triangle of points `x1,y1`, `x2,y2`, and `x3,y3`.
+Draw a filled triangle of points `x1,y1`, `x2,y2`, and `x3,y3`.
 
 ### Draw Polygon
 `screen.polygon(Point(x1,y1),Point(x2,y2),...)`
 
 Draw a filled polygon defined by the points x1,y1 to xn, yn)
 
-### Angled Line
+### Line, Angled
 `screen.line(Point(x1,y1),Point(x2,y2))`
 
 Draw a line from x1,y1 to x2,y2.
 
-### Horizontal Line
+### Line, Horizontal
 `screen.h_span(Point(x,y),l)`
 
 Draw a horizontal line starting at x,y of length l. Much faster than screen.line().
 
-### Vertical Line
+### Line, Vertical
 `screen.v_span(Point(x,y),l)`
 
 Draw a vertical line starting at x,y of length l. Much faster than screen.line().
