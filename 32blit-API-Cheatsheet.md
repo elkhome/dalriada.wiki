@@ -89,3 +89,30 @@ Transformation options are:
 `screen.sprite(Rect(xi,yi,w,h), Point(x,y), transformation)`
 
 Draw a rectangle of sprites from the sprite sheet to position `x,y`. `Rect(xi,yi,w,h)` is defined in units of 8x8 sprites, where `Rect(0,1,2,3)` describes a rectangle two sprites wide and three sprites tall, starting with the 1st sprite in the 2nd row.
+
+## Hardware
+
+### Button, pressed
+`if(buttons.pressed & b) {}`
+
+Returns `true` if the button `b` has just been pressed. Only returns true once per key press.
+
+Button options are:
+* A
+* B
+* X
+* Y
+* DPAD_LEFT
+* DPAD_RIGHT
+* DPAD_UP
+* DPAD_DOWN
+
+### Button, held
+`if(buttons.state & b) {}`
+
+Returns `true` as long as the button `b` is pressed.
+
+### Button, released
+`if(buttons.released & b) {}`
+
+Returns `true` once when the button `b` is released.
